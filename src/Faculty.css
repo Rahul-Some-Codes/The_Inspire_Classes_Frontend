@@ -1,0 +1,163 @@
+/* MAIN SECTION */
+.faculty-section {
+    width: 100%;
+    padding: 80px 5%; /* Padding thodi kam ki hai side se jagah banane ke liye */
+    background: #fdfdfd;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+/* HEADING */
+.faculty-title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    position: relative;
+    display: inline-block;
+}
+
+.faculty-title::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -10px;
+    width: 150px;
+    height: 4px;
+    background: #0078d4;
+    border-radius: 10px;
+}
+
+.faculty-subtitle {
+    margin-top: 20px;
+    font-size: 1.1rem;
+    color: #555;
+}
+
+/* WRAPPER - Grid/Flex logic updated for 4 columns */
+.faculty-wrapper {
+    margin-top: 70px;
+    display: flex;
+    justify-content: center;
+    gap: 20px; /* Gap standard rakha hai */
+    flex-wrap: wrap;
+    align-items: stretch;
+}
+
+.faculty-card {
+    /* Laptop logic: 4 cards in a row */
+    flex: 1 1 calc(25% - 20px); 
+    min-width: 250px;
+    max-width: 280px; 
+    
+    position: relative;
+    margin-bottom: 40px; /* Bottom margin badhaya hai images ke gap ke liye */
+    display: flex;
+    flex-direction: column;
+}
+
+/* IMAGE SETUP */
+.faculty-img-wrapper {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+    border: 5px solid #fff;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.faculty-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* CONTENT BOX */
+.faculty-content {
+    background: #fff;
+    margin-top: -65px; 
+    padding: 80px 20px 25px 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+    
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #f0f0f0;
+}
+
+.faculty-card:hover .faculty-content {
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+    border-color: #0078d4;
+}
+
+.faculty-content h3 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.faculty-content h4 {
+    font-size: 0.95rem;
+    color: #0078d4;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.faculty-content p {
+    font-size: 0.88rem;
+    color: #666;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    flex-grow: 1; /* Taaki button bottom par push ho jaye */
+}
+
+/* BUTTON */
+.faculty-btn {
+    align-self: center;
+    margin-top: auto;
+    display: inline-block;
+    padding: 10px 20px;
+    background: #0078d4;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    transition: 0.3s;
+    border: none;
+    cursor: pointer;
+}
+
+.faculty-btn:hover {
+    background: #005a9e;
+    transform: translateY(-2px);
+}
+
+/* --- RESPONSIVE BREAKPOINTS --- */
+
+/* Small Laptops / Big Tablets */
+@media (max-width: 1200px) {
+    .faculty-card {
+        flex: 1 1 calc(33.33% - 20px); /* 3 cards */
+    }
+}
+
+/* Tablets */
+@media (max-width: 992px) {
+    .faculty-card {
+        flex: 1 1 calc(50% - 20px); /* 2 cards */
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .faculty-card {
+        flex: 1 1 100%; /* 1 card */
+        max-width: 320px;
+    }
+}

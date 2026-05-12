@@ -1,0 +1,73 @@
+.ex-section {
+  width: 100%;
+  padding: 60px 0;
+  /* Orange to Blue gradient - Adventure/Travel vibes */
+  background: linear-gradient(135deg, #ff9966, #ff5e62, #0078d4);
+  color: #fff;
+  text-align: center;
+  height: 480px;
+  
+}
+
+.ex-header h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.ex-header p {
+  font-size: 18px;
+  max-width: 700px;
+  margin: auto;
+  opacity: 0.95;
+  line-height: 1.5;
+}
+
+/* Slider Container */
+.ex-slider-wrapper {
+  position: relative;
+  width: 85%;
+  margin: 40px auto 0;
+  overflow: hidden;
+}
+
+/* Each Card */
+.ex-card {
+  padding: 10px;
+}
+
+.ex-card img {
+  width: 100%;
+  height: 250px; /* Thoda bada rakha hai excursion photos ke liye */
+  object-fit: cover;
+  border-radius: 15px;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.3);
+  border: 4px solid rgba(255, 255, 255, 0.3);
+}
+
+/* ========== MOBILE RESPONSIVE ========== */
+@media (max-width: 600px) {
+  .ex-section {
+    padding: 40px 0;
+  }
+
+  .ex-header h2 {
+    font-size: 20px;
+    padding: 0 10px;
+  }
+
+  .ex-header p {
+    font-size: 14px;
+    max-width: 90%;
+  }
+
+  .ex-slider-wrapper {
+    width: 90%;
+  }
+
+  .ex-card img {
+    height: 180px;
+    border-radius: 12px;
+  }
+}

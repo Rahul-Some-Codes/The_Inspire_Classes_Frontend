@@ -1,0 +1,203 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 6%;
+  background-color: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Logo Section */
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.nav-logo img {
+  height: 40px;
+  width: auto;
+}
+
+.logo-text {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: #1e40af; /* Deep Blue */
+  letter-spacing: -0.5px;
+}
+
+/* Center Links (Desktop) */
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 35px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #4b5563; /* Gray */
+  font-weight: 600;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.nav-links a:hover, .nav-links a.active {
+  color: #2563eb;
+}
+
+/* Underline animation for active link */
+.nav-links a.active::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: #2563eb;
+}
+
+/* Right Auth Section */
+.nav-auth {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Buttons Styling */
+.login-btn, .dashboard-nav-btn {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 9px 22px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.login-btn:hover, .dashboard-nav-btn:hover {
+  background-color: #1e40af;
+  transform: translateY(-1px);
+}
+
+.logout-nav-btn {
+  background-color: #fee2e2;
+  color: #dc2626;
+  border: 1px solid #fecaca;
+  padding: 9px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  transition: 0.3s;
+}
+
+.logout-nav-btn:hover {
+  background-color: #fca5a5;
+  color: white;
+}
+
+/* Mobile Menu Icon */
+.mobile-menu-icon {
+  display: none;
+  font-size: 24px;
+  color: #374151;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* --- Responsive Design (Mobile) --- */
+
+@media (max-width: 768px) {
+  .nav-links {
+    display: none; /* Desktop menu hide */
+  }
+
+  /* Mobile Dropdown Menu */
+  .nav-links-mobile {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+    background-color: #ffffff;
+    left: 0;
+    top: 70px;
+    width: 100%;
+    padding: 20px 0;
+    gap: 20px;
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+    align-items: center;
+    z-index: 999;
+    animation: slideDown 0.3s ease-out;
+  }
+
+  @keyframes slideDown {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .nav-links-mobile li a {
+    font-size: 1.2rem;
+    color: #1f2937;
+    text-decoration: none;
+    font-weight: 600;
+  }
+
+  .mobile-menu-icon {
+    display: block;
+  }
+
+  .nav-auth {
+    gap: 8px;
+  }
+
+  .logo-text {
+    font-size: 1.2rem;
+  }
+
+  .login-btn {
+    padding: 7px 15px;
+    font-size: 0.9rem;
+  }
+}
+
+/* Pehle se jo CSS hai wo rahegi, bas ye additions karein: */
+
+/* Desktop par mobile wala button hide rakho */
+.mobile-only-auth {
+  display: none;
+}
+
+/* --- Responsive Design (Mobile) --- */
+
+@media (max-width: 768px) {
+  /* Desktop wala login button hide kar do */
+  .desktop-auth {
+    display: none;
+  }
+
+  /* Mobile list ke andar wala login button show karo */
+  .mobile-only-auth {
+    display: block;
+    width: 80%; /* Button ki width adjust karne ke liye */
+  }
+
+  .mobile-only-auth .login-btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .nav-links-mobile {
+    /* Existing styles... */
+    padding: 30px 0;
+  }
+}

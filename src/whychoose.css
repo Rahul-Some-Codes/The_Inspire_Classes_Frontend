@@ -1,0 +1,99 @@
+/* MAIN SECTION */
+.why-section {
+  width: 100%;
+  padding: 80px 8%;
+  background: #ffffff;
+  text-align: center;
+}
+
+/* TITLE */
+.why-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 10px;
+}
+
+/* BLUE UNDERLINE */
+.why-underline {
+  width: 100%;
+  max-width: 450px; /* Limit max width */
+  height: 4px;
+  background: #0078d4; /* Consistent with your Navbar blue */
+  margin: 0 auto 45px auto;
+  border-radius: 10px;
+}
+
+/* MAIN GRID: 2 COLUMNS */
+.why-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+/* COLUMN */
+.why-column {
+  width: 45%;
+  min-width: 300px;
+}
+
+/* SINGLE POINT */
+.why-point {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 35px;
+  text-align: left;
+}
+
+/* ICON STYLE */
+.why-icon {
+  font-size: 32px;
+  color: #0078d4;
+  margin-top: 4px;
+  flex-shrink: 0; /* Icon size fix */
+  animation: float 3s infinite ease-in-out;
+}
+
+/* POINT TEXTS */
+.why-point h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #222;
+}
+
+.why-point p {
+  color: #555;
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+/* Floating animation */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .why-section {
+    padding: 50px 6%;
+  }
+  .why-title {
+    font-size: 1.8rem;
+  }
+  .why-underline {
+    max-width: 200px;
+    margin-bottom: 30px;
+  }
+  .why-container {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .why-column {
+    width: 100%;
+  }
+}

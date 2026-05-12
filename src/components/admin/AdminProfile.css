@@ -1,0 +1,124 @@
+.profile-section {
+    padding: 40px 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.profile-section h2 {
+    color: #2d3436;
+    margin-bottom: 30px;
+    font-weight: 600;
+    text-align: center;
+}
+
+/* Card Style */
+.profile-edit-card {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    align-items: center;
+}
+
+/* Image Section */
+.image-edit-container {
+    flex: 1;
+    min-width: 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.large-profile-img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #6c63ff;
+    padding: 5px;
+    background: #fff;
+    box-shadow: 0 5px 15px rgba(108, 99, 255, 0.2);
+}
+
+/* Info Section */
+.admin-info {
+    flex: 2;
+    min-width: 280px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.info-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.info-group label {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #636e72;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.info-group input {
+    padding: 12px 15px;
+    border-radius: 8px;
+    border: 1px solid #dfe6e9;
+    background-color: #f8f9fa;
+    color: #2d3436;
+    font-size: 1rem;
+    cursor: not-allowed;
+}
+
+/* Button Styling */
+.btn-secondary {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #f1f2f6;
+    color: #2d3436;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    border: 1px solid #dfe6e9;
+}
+
+.btn-secondary:hover {
+    background-color: #dfe6e9;
+}
+
+.btn-primary {
+    padding: 10px 25px;
+    background-color: #6c63ff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    width: 100%;
+    transition: transform 0.2s, background 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #574bdf;
+    transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .profile-edit-card {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .admin-info {
+        width: 100%;
+    }
+}

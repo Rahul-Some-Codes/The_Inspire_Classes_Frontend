@@ -1,0 +1,46 @@
+/* Live pulse animation */
+.pulse-dot {
+    height: 10px;
+    width: 10px;
+    background-color: #ff4d4d;
+    border-radius: 50%;
+    display: inline-block;
+    margin-right: 8px;
+    box-shadow: 0 0 0 0 rgba(255, 77, 77, 0.7);
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(255, 77, 77, 0.7); }
+    70% { transform: scale(1); box-shadow: 0 0 0 10px rgba(255, 77, 77, 0); }
+    100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(255, 77, 77, 0); }
+}
+
+.live-card.live {
+    background: #fff5f5;
+    border: 1px solid #feb2b2;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+.btn-join {
+    background-color: #2d8cff; /* Zoom Blue */
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background 0.3s;
+}
+
+.btn-join:hover {
+    background-color: #1a73e8;
+}
+
+.lecture-item.active {
+    background-color: #eef2ff;
+    border-left: 4px solid #4f46e5;
+}
